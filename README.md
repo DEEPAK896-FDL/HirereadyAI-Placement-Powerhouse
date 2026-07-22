@@ -1,13 +1,4 @@
 HireReadyAI – AI Powered Placement Intelligence Platform
-👥 Team Members
-
-Bharath Kumar S
-
-Deepak MS
-
-Deepalakshmi S
-
-Atchaya E
 
 📌 Project Overview
 
@@ -138,6 +129,5 @@ Voice emotion analysis in interviews
 
 Blockchain-based certification
 
-🏆 Hackathon Submission
 
 HireReadyAI demonstrates how AI can transform traditional placement processes into intelligent, automated, and scalable systems
